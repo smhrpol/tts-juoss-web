@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fdf6ee" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1410" media="(prefers-color-scheme: dark)">
 <title>TTS Juoss Web Uji Coba</title>
-<meta name="claude:search" content="Teka-teki silang berbahasa Indonesia versi web. Pemain mengetuk kotak, membaca soal, mengisi dengan keyboard, lalu mengecek jawaban.">
+<meta name="claude:search" content="Teka-teki silang berbahasa Indonesia versi web. Pemain mengetuk kotak, membaca soal, mengisi dengan keyboard atau huruf acak, lalu mengecek jawaban.">
 <style>
 :root{
   --bg-app:#fdf6ee;
@@ -245,15 +245,12 @@ select:focus-visible{
   pointer-events:none;
 }
 
-/* Kotak soal sticky dengan tombol panah > */
+/* Kotak soal bersih dengan tombol panah > */
 #q{
-  position:sticky;
-  bottom:calc(env(safe-area-inset-bottom,0px) + 8px);
-  z-index:10;
   display:flex;
   align-items:stretch;
-  margin-top:10px;
-  min-height:56px;
+  margin-top:9px;
+  min-height:54px;
   background:var(--surface-clue);
   border:1px solid var(--cell-border);
   border-radius:12px;
@@ -285,6 +282,121 @@ select:focus-visible{
   transition:background-color .12s ease;
 }
 #next:active{background:var(--cell-word-active)}
+
+/* Saklar mode input */
+.mode-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-top:8px;
+  padding:6px 8px 6px 12px;
+  background:var(--surface-pill);
+  border:1px solid var(--cell-border);
+  border-radius:12px;
+}
+.mode-label{
+  font-size:12.5px;
+  font-weight:700;
+  color:var(--text-muted);
+  white-space:nowrap;
+}
+.mode-switch{
+  display:inline-flex;
+  align-items:center;
+  gap:2px;
+  padding:3px;
+  background:var(--surface-container);
+  border-radius:999px;
+  border:1px solid var(--cell-border);
+}
+.mode-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  border:0;
+  border-radius:999px;
+  padding:5px 10px;
+  background:transparent;
+  color:var(--text-muted);
+  font-family:inherit;
+  font-size:12px;
+  font-weight:700;
+  line-height:1;
+  white-space:nowrap;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .14s ease,color .14s ease;
+}
+.mode-btn.active{
+  background:var(--accent-primary);
+  color:var(--text-on-accent);
+}
+.mode-btn:focus-visible{
+  outline:2px solid var(--accent-primary);
+  outline-offset:1px;
+}
+
+/* Keyboard huruf acak (2x7) */
+#kb{
+  display:none;
+  grid-template-columns:repeat(7,1fr);
+  gap:5px;
+  margin-top:8px;
+  padding:7px;
+  background:var(--surface-container);
+  border-radius:14px;
+}
+#kb.show{display:grid}
+#kb button{
+  height:42px;
+  border:1.5px solid var(--cell-border);
+  border-radius:8px;
+  background:var(--cell-bg);
+  color:var(--text-primary);
+  font:800 16px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  user-select:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .1s ease,transform .08s ease,border-color .1s ease;
+}
+#kb button:active,
+#kb button.press{
+  background:var(--cell-word-active);
+  border-color:var(--accent-primary);
+  transform:scale(.94);
+}
+#kb button:disabled{
+  opacity:.45;
+  cursor:default;
+}
+#kb button.kb-act{
+  background:var(--accent-primary);
+  border-color:var(--accent-primary);
+  color:var(--text-on-accent);
+}
+#kb button.kb-act:active{
+  background:var(--accent-hover);
+  border-color:var(--accent-hover);
+}
+#kb.shake{animation:kbShake .22s ease}
+@keyframes kbShake{
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(-4px)}
+  75%{transform:translateX(4px)}
+}
+#kb-note{
+  margin:5px 2px 0;
+  font-size:12px;
+  font-weight:700;
+  color:var(--error);
+  text-align:center;
+}
+#kb-note:empty{display:none}
 
 /* Tombol aksi */
 .actions{
@@ -335,9 +447,7 @@ button.b:active{transform:scale(.98)}
 #m.warn{background:var(--error-bg);color:var(--error)}
 
 /* Daftar soal */
-.clue-section{
-  margin-top:18px;
-}
+.clue-section{margin-top:18px}
 .clue-section h2{
   margin:0 0 8px;
   font-size:.95rem;
@@ -373,6 +483,35 @@ button.b:active{transform:scale(.98)}
   border-left-color:var(--accent-primary);
   font-weight:600;
 }
+
+/* Layar sangat sempit */
+@media(max-width:350px){
+  .mode-btn{padding:5px 8px;font-size:11.5px;gap:4px}
+  .mode-label{font-size:11.5px}
+  #kb button{height:38px;font-size:15px}
+}
+
+/* Tata letak 2 kolom khusus desktop / layar >= 900px */
+@media(min-width:900px){
+  main{
+    max-width:920px;
+    padding:16px 20px 36px;
+  }
+  .topbar{margin-bottom:14px}
+  .layout{
+    display:grid;
+    grid-template-columns:minmax(380px,460px) minmax(300px,1fr);
+    gap:22px;
+    align-items:start;
+  }
+  .panel-play{
+    position:sticky;
+    top:16px;
+  }
+  .k{font-size:21px}
+  .actions{margin-top:0}
+  .clue-section:first-of-type{margin-top:16px}
+}
 </style>
 </head>
 <body>
@@ -386,39 +525,215 @@ button.b:active{transform:scale(.98)}
   </header>
 
   <p id="er" role="alert"></p>
-  <div id="g"></div>
-  <input id="i" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Ketik huruf">
 
-  <div id="q">
-    <div id="qt">Memuat soal...</div>
-    <button type="button" id="next" aria-label="Soal berikutnya" title="Soal berikutnya">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <polyline points="9 6 15 12 9 18"></polyline>
-      </svg>
-    </button>
+  <div class="layout">
+    <div class="panel-play">
+      <div id="g"></div>
+      <input id="i" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Ketik huruf">
+
+      <div id="q">
+        <div id="qt">Memuat soal...</div>
+        <button type="button" id="next" aria-label="Soal berikutnya" title="Soal berikutnya">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 6 15 12 9 18"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="mode-bar" aria-label="Pengaturan mode input">
+        <span class="mode-label">Mode input</span>
+        <div class="mode-switch" role="group" aria-label="Pilih mode input">
+          <button type="button" id="mode-kb" class="mode-btn" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+              <path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M8 13h8"></path>
+            </svg>
+            <span>Keyboard</span>
+          </button>
+          <button type="button" id="mode-acak" class="mode-btn" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+            <span>Huruf Acak</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="kb" aria-label="Keyboard huruf acak"></div>
+      <p id="kb-note" role="status"></p>
+    </div>
+
+    <div class="panel-side">
+      <div class="actions">
+        <button type="button" class="b" id="cek">Cek jawaban</button>
+        <button type="button" class="b" id="hapus">Kosongkan</button>
+      </div>
+      <p id="m" role="status"></p>
+
+      <section class="clue-section">
+        <h2>Mendatar</h2>
+        <ul id="ACROSS" class="clue-list"></ul>
+      </section>
+      <section class="clue-section">
+        <h2>Menurun</h2>
+        <ul id="DOWN" class="clue-list"></ul>
+      </section>
+    </div>
   </div>
-
-  <div class="actions">
-    <button type="button" class="b" id="cek">Cek jawaban</button>
-    <button type="button" class="b" id="hapus">Kosongkan</button>
-  </div>
-  <p id="m" role="status"></p>
-
-  <section class="clue-section">
-    <h2>Mendatar</h2>
-    <ul id="ACROSS" class="clue-list"></ul>
-  </section>
-  <section class="clue-section">
-    <h2>Menurun</h2>
-    <ul id="DOWN" class="clue-list"></ul>
-  </section>
 </main>
 
 <script>
+const ALPHABET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const MODE_KEY='tts-input-mode';
+const POOL_SIZE=12;
+
 let L,file,data=[];
 const $=id=>document.getElementById(id),cells={},KEYS=()=>'tts-'+file+'-'+L.levelNumber;
 let saved={},cur=null,pos=null,orderedClues=[];
-let yakin=0,hapusTimer=null,justBack=false;
+let yakin=0,hapusTimer=null,justBack=false,kbNoteTimer=null;
+let inputMode=detectDefaultMode(),kbPool=[],shuffleNonce={};
+
+function detectDefaultMode(){
+  try{
+    const s=localStorage.getItem(MODE_KEY);
+    if(s==='keyboard'||s==='acak')return s;
+  }catch(e){}
+  const isDesktop=window.matchMedia&&window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  return isDesktop?'keyboard':'acak';
+}
+
+function hashStr(str){
+  let h=2166136261;
+  for(let i=0;i<str.length;i++){
+    h^=str.charCodeAt(i);
+    h=Math.imul(h,16777619);
+  }
+  return h>>>0;
+}
+
+function makeRng(seed){
+  let s=seed||1;
+  return ()=>{
+    s=(Math.imul(s,1664525)+1013904223)>>>0;
+    return s/4294967296;
+  };
+}
+
+function clueKey(c){
+  return `${file}|${L.levelNumber}|${c.direction}|${c.n}|${c.answer}`;
+}
+
+function buildPool(c){
+  if(!c)return [];
+  const key=clueKey(c);
+  const nonce=shuffleNonce[key]||0;
+  const rng=makeRng(hashStr(key+'#'+nonce));
+  const letters=[...c.answer.toUpperCase()].filter(ch=>/^[A-Z]$/.test(ch));
+  const used=new Set(letters);
+  const pool=letters.slice(0,POOL_SIZE);
+  const candidates=[...ALPHABET].filter(ch=>!used.has(ch));
+  for(let i=candidates.length-1;i>0;i--){
+    const j=Math.floor(rng()*(i+1));
+    [candidates[i],candidates[j]]=[candidates[j],candidates[i]];
+  }
+  for(let i=0;pool.length<POOL_SIZE&&i<candidates.length;i++){
+    pool.push(candidates[i]);
+  }
+  for(let i=pool.length-1;i>0;i--){
+    const j=Math.floor(rng()*(i+1));
+    [pool[i],pool[j]]=[pool[j],pool[i]];
+  }
+  return pool;
+}
+
+function setKbNote(msg){
+  const el=$('kb-note');
+  if(!el)return;
+  clearTimeout(kbNoteTimer);
+  el.textContent=msg;
+  if(msg){
+    kbNoteTimer=setTimeout(()=>{el.textContent=''},1800);
+  }
+}
+
+function makeActionBtn(label,aria,svgPath,onClick){
+  const b=document.createElement('button');
+  b.type='button';
+  b.className='kb-act';
+  b.setAttribute('aria-label',aria);
+  b.title=aria;
+  b.innerHTML=svgPath;
+  b.onclick=onClick;
+  return b;
+}
+
+function renderKb(){
+  const kb=$('kb');
+  kb.textContent='';
+  kbPool=cur?buildPool(cur):[];
+  const addLetter=(idx)=>{
+    const ch=kbPool[idx];
+    const b=document.createElement('button');
+    b.type='button';
+    if(ch){
+      b.textContent=ch;
+      b.dataset.ch=ch;
+      b.onclick=()=>{
+        if(!cur||!pos)return;
+        setKbNote('');
+        type(ch);
+      };
+    }else{
+      b.textContent='';
+      b.disabled=true;
+    }
+    kb.append(b);
+  };
+  for(let i=0;i<6;i++)addLetter(i);
+  kb.append(makeActionBtn(
+    '×',
+    'Hapus huruf',
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>',
+    ()=>{if(cur&&pos){setKbNote('');back()}}
+  ));
+  for(let i=6;i<12;i++)addLetter(i);
+  kb.append(makeActionBtn(
+    '↻',
+    'Acak ulang huruf',
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"></path><polyline points="21 3 21 9 15 9"></polyline></svg>',
+    ()=>{
+      if(!cur)return;
+      const key=clueKey(cur);
+      shuffleNonce[key]=(shuffleNonce[key]||0)+1;
+      setKbNote('');
+      renderKb();
+    }
+  ));
+}
+
+function setMode(mode,fromUser=false){
+  inputMode=mode==='acak'?'acak':'keyboard';
+  if(fromUser){
+    try{localStorage.setItem(MODE_KEY,inputMode)}catch(e){}
+  }
+  const isAcak=inputMode==='acak';
+  $('mode-kb').classList.toggle('active',!isAcak);
+  $('mode-kb').setAttribute('aria-pressed',String(!isAcak));
+  $('mode-acak').classList.toggle('active',isAcak);
+  $('mode-acak').setAttribute('aria-pressed',String(isAcak));
+  $('kb').classList.toggle('show',isAcak);
+  setKbNote('');
+  renderKb();
+  if(isAcak){
+    $('i').blur();
+  }else if(fromUser&&cur){
+    $('i').value=' ';
+    $('i').focus({preventScroll:true});
+  }
+}
 
 function resetHapusBtn(){
   yakin=0;
@@ -435,6 +750,7 @@ function load(level){
   orderedClues=[];
   saved={};
   resetHapusBtn();
+  setKbNote('');
   try{saved=JSON.parse(localStorage.getItem(KEYS()))||{}}catch(e){}
   for(const id in cells)delete cells[id];
   $('g').textContent=$('ACROSS').textContent=$('DOWN').textContent=$('m').textContent='';
@@ -448,7 +764,7 @@ function load(level){
   const starts=[...new Set(L.clues.map(c=>c.startRow*100+c.startCol))].sort((a,b)=>a-b);
   L.clues.forEach(c=>{
     c.n=starts.indexOf(c.startRow*100+c.startCol)+1;
-    c.keys=[...c.answer].map((h,i)=>{
+    c.keys=[...c.answer.toUpperCase()].map((h,i)=>{
       const r=c.startRow+(c.direction=='DOWN'?i:0);
       const k=c.startCol+(c.direction=='ACROSS'?i:0);
       const id=r+','+k;
@@ -466,7 +782,7 @@ function load(level){
     const li=document.createElement('li');
     li.textContent=`${c.n}. ${c.clue} (${c.answer.length})`;
     li.onclick=()=>{
-      pick(c.keys[0],c);
+      pick(c.keys[0],c,inputMode==='keyboard');
       $('g').scrollIntoView({behavior:'smooth',block:'nearest'});
     };
     c.li=li;
@@ -487,9 +803,15 @@ function load(level){
       e.onclick=()=>{
         let c=x.words.includes(cur)?cur:x.words[0];
         if(pos==id&&x.words.length>1)c=x.words.find(a=>a!=cur);
-        pick(id,c);
+        pick(id,c,inputMode==='keyboard');
       };
     }
+  }
+
+  if(orderedClues.length){
+    pick(orderedClues[0].keys[0],orderedClues[0],false);
+  }else{
+    renderKb();
   }
 }
 
@@ -514,13 +836,22 @@ function paint(){
   });
 }
 
-function pick(id,c){
+function pick(id,c,shouldFocus=true){
   cur=c;
   pos=id;
   paint();
-  $('qt').textContent=`${c.n} ${c.direction=='DOWN'?'Menurun':'Mendatar'}: ${c.clue} (${c.answer.length} huruf)`;
-  $('i').value=' ';
-  $('i').focus({preventScroll:true});
+  $('qt').textContent=c.clue;
+  $('qt').setAttribute('aria-label',`${c.n} ${c.direction=='DOWN'?'Menurun':'Mendatar'}: ${c.clue} (${c.answer.length} huruf)`);
+  setKbNote('');
+  renderKb();
+  if(inputMode==='keyboard'){
+    if(shouldFocus){
+      $('i').value=' ';
+      $('i').focus({preventScroll:true});
+    }
+  }else{
+    $('i').blur();
+  }
 }
 
 function nextClue(step){
@@ -528,7 +859,7 @@ function nextClue(step){
   const idx=cur?orderedClues.indexOf(cur):-1;
   const c=orderedClues[(idx+step+orderedClues.length)%orderedClues.length];
   const firstEmpty=c.keys.find(id=>!cells[id].v);
-  pick(firstEmpty||c.keys[0],c);
+  pick(firstEmpty||c.keys[0],c,inputMode==='keyboard');
 }
 
 function moveDir(dr,dc){
@@ -541,10 +872,11 @@ function moveDir(dr,dc){
   const nc=(t.words.includes(cur)&&cur.direction==wanted)
     ?cur
     :(t.words.find(w=>w.direction==wanted)||t.words[0]);
-  pick(tid,nc);
+  pick(tid,nc,inputMode==='keyboard');
 }
 
 function set(v){
+  if(!pos||!cells[pos])return;
   const x=cells[pos];
   x.v=v;
   x.e.classList.remove('x');
@@ -556,46 +888,84 @@ function set(v){
 }
 
 function move(d){
+  if(!cur||!pos)return;
   const n=cur.keys[cur.keys.indexOf(pos)+d];
   if(n){pos=n;paint()}
 }
 
 function back(){
+  if(!cur||!pos)return;
   if(!cells[pos].v)move(-1);
   set('');
 }
 
 function type(h){
+  if(!cur||!pos)return;
   set(h);
   move(1);
 }
 
+$('mode-kb').onclick=()=>setMode('keyboard',true);
+$('mode-acak').onclick=()=>setMode('acak',true);
 $('next').onclick=()=>nextClue(1);
 $('qt').onclick=()=>{
   if(pos&&cells[pos]&&cells[pos].words.length>1){
     const other=cells[pos].words.find(a=>a!=cur);
-    if(other)pick(pos,other);
+    if(other)pick(pos,other,inputMode==='keyboard');
   }
 };
 
-$('i').addEventListener('keydown',e=>{
-  if(!cur)return;
-  if(e.key=='Backspace'){
+function handleKeyAction(e){
+  if(!cur||!pos)return;
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key==='Backspace'){
     e.preventDefault();
     justBack=true;
     back();
     setTimeout(()=>{justBack=false},0);
-  }else if(e.key=='ArrowRight'){e.preventDefault();moveDir(0,1)}
-  else if(e.key=='ArrowLeft'){e.preventDefault();moveDir(0,-1)}
-  else if(e.key=='ArrowDown'){e.preventDefault();moveDir(1,0)}
-  else if(e.key=='ArrowUp'){e.preventDefault();moveDir(-1,0)}
-  else if(e.key=='Tab'||e.key=='Enter'){e.preventDefault();nextClue(e.shiftKey?-1:1)}
+  }else if(e.key==='ArrowRight'){e.preventDefault();moveDir(0,1)}
+  else if(e.key==='ArrowLeft'){e.preventDefault();moveDir(0,-1)}
+  else if(e.key==='ArrowDown'){e.preventDefault();moveDir(1,0)}
+  else if(e.key==='ArrowUp'){e.preventDefault();moveDir(-1,0)}
+  else if(e.key==='Tab'||e.key==='Enter'){e.preventDefault();nextClue(e.shiftKey?-1:1)}
+  else if(/^[a-zA-Z]$/.test(e.key)){
+    const h=e.key.toUpperCase();
+    if(inputMode==='acak'){
+      e.preventDefault();
+      if(kbPool.includes(h)){
+        const btn=$('kb').querySelector(`button[data-ch="${h}"]`);
+        if(btn){
+          btn.classList.add('press');
+          setTimeout(()=>btn.classList.remove('press'),120);
+        }
+        setKbNote('');
+        type(h);
+      }else{
+        $('kb').classList.remove('shake');
+        void $('kb').offsetWidth;
+        $('kb').classList.add('shake');
+        setKbNote(`Huruf "${h}" tidak ada di tombol acak.`);
+      }
+    }else if(e.target!==$('i')){
+      e.preventDefault();
+      type(h);
+    }
+  }
+}
+
+$('i').addEventListener('keydown',handleKeyAction);
+window.addEventListener('keydown',e=>{
+  if(e.target===$('i'))return;
+  const tag=e.target&&e.target.tagName;
+  if(tag==='SELECT'||tag==='TEXTAREA'||tag==='INPUT')return;
+  if(e.key==='Enter'&&tag==='BUTTON'&&!e.target.classList.contains('k'))return;
+  handleKeyAction(e);
 });
 
 $('i').addEventListener('input',e=>{
-  if(!cur)return;
+  if(!cur||!pos||inputMode!=='keyboard')return;
   const v=$('i').value;
-  if(e.inputType=='deleteContentBackward'){
+  if(e.inputType==='deleteContentBackward'){
     if(!justBack)back();
   }else{
     const h=v.slice(-1).toUpperCase();
@@ -662,6 +1032,8 @@ function pakai(f,d){
   d.forEach((l,n)=>$('lv').add(new Option('Level '+l.levelNumber,n)));
   load(d[0]);
 }
+
+setMode(inputMode,false);
 
 const isi={};
 (async()=>{
