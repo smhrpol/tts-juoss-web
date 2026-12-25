@@ -1,0 +1,48 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>TTS Juoss Web Uji Coba</title>
+<meta name="claude:search" content="Teka-teki silang berbahasa Indonesia versi web. Pemain mengetuk kotak, membaca soal, mengisi dengan keyboard, lalu mengecek jawaban.">
+<style>
+:root{--bg:#f8fafc;--c:#fff;--t:#0f172a;--l:#cbd5e1;--h:#e2e8f0;--a:#1e293b;--at:#fff;--e:#c62828;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f172a;--c:#1e293b;--t:#f1f5f9;--l:#475569;--h:#334155;--a:#fbbf24;--at:#0f172a;--e:#f87171;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f172a;--c:#1e293b;--t:#f1f5f9;--l:#475569;--h:#334155;--a:#fbbf24;--at:#0f172a;--e:#f87171;color-scheme:dark}
+:root{padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--t);font-family:system-ui,sans-serif}
+main{max-width:460px;margin:auto;padding:12px}h1{font-size:1.2rem;margin:0 0 12px}
+#g{display:grid;gap:3px;position:relative}
+.k{aspect-ratio:1;border:1px solid var(--l);border-radius:5px;background:var(--c);color:var(--t);font:700 min(5vw,22px) system-ui;padding:0;position:relative}
+.k small{position:absolute;left:2px;top:0;font-size:9px;font-weight:400}
+.k.w{background:var(--h)}.k.s{background:var(--a);color:var(--at)}.k.x{border:2px solid var(--e);color:var(--e)}.k.s.x{color:var(--at)}
+#i{position:fixed;left:0;top:50%;opacity:0;width:1px;height:1px;font-size:16px}
+#q{position:sticky;bottom:env(safe-area-inset-bottom,0);background:var(--c);border:1px solid var(--l);border-radius:10px;padding:10px;margin-top:12px;min-height:3em}
+button.b{background:var(--a);color:var(--at);border:0;border-radius:8px;padding:10px 14px;margin:10px 8px 0 0;font-weight:600}
+li{margin:4px 0;cursor:pointer}
+</style></head><body><main><h1 id="j"></h1><div id="g"></div><input id="i" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Ketik huruf">
+<div id="q">Ketuk salah satu kotak untuk mulai.</div>
+<button class="b" id="cek">Cek jawaban</button><button class="b" id="hapus">Kosongkan</button><p id="m" role="status"></p>
+<h2>Mendatar</h2><ul id="ACROSS"></ul><h2>Menurun</h2><ul id="DOWN"></ul></main>
+<script>
+const L={"levelNumber": 1, "packageName": "Sulit", "title": "Sulit - Level 1", "rows": 10, "cols": 10, "clues": [{"id": 1, "number": 1, "clue": "Istilah bahasa Italia untuk tembikar tanah liat kemerahan yang dibakar tanpa glasir", "answer": "TERRACOTTA", "startRow": 0, "startCol": 0, "direction": "ACROSS"}, {"id": 2, "number": 2, "clue": "Hero penembak jitu berjuluk mantan musisi di game mobile populer Whiteout Survival", "answer": "LYNN", "startRow": 2, "startCol": 0, "direction": "ACROSS"}, {"id": 3, "number": 3, "clue": "Raja Kera sakti legendaris dari kisah Tiongkok dan game aksi", "answer": "WUKONG", "startRow": 3, "startCol": 4, "direction": "ACROSS"}, {"id": 4, "number": 4, "clue": "Nilai atau data yang menyimpang jauh dari pola umum", "answer": "OUTLIER", "startRow": 5, "startCol": 0, "direction": "ACROSS"}, {"id": 5, "number": 5, "clue": "Bakal makhluk hidup pada tahap awal perkembangan sebelum lahir atau menetas", "answer": "EMBRIO", "startRow": 7, "startCol": 4, "direction": "ACROSS"}, {"id": 6, "number": 6, "clue": "Sungai panjang di Asia Tenggara yang mengalir dari dataran tinggi ke Laut Andaman", "answer": "SALWEEN", "startRow": 9, "startCol": 0, "direction": "ACROSS"}, {"id": 7, "number": 7, "clue": "Kota di negara bagian Ohio, AS, atau kota tua ikonik di Spanyol", "answer": "TOLEDO", "startRow": 0, "startCol": 0, "direction": "DOWN"}, {"id": 8, "number": 8, "clue": "Titik atau bercak kecil yang sering jadi kiasan cela", "answer": "NOKTAH", "startRow": 2, "startCol": 2, "direction": "DOWN"}, {"id": 9, "number": 9, "clue": "Kata kunci perulangan bersyarat dalam pemrograman", "answer": "WHILE", "startRow": 3, "startCol": 4, "direction": "DOWN"}, {"id": 10, "number": 10, "clue": "Senapan berlaras pendek yang ringkas untuk pertempuran jarak menengah", "answer": "KARABIN", "startRow": 3, "startCol": 6, "direction": "DOWN"}, {"id": 11, "number": 11, "clue": "Umbi talas dengan rasa manis gurih yang populer di aneka minuman", "answer": "TARO", "startRow": 0, "startCol": 7, "direction": "DOWN"}, {"id": 12, "number": 12, "clue": "Ilmuwan kimia pencetus bilangan konstanta jumlah partikel per mol", "answer": "AVOGADRO", "startRow": 0, "startCol": 9, "direction": "DOWN"}]};
+const $=id=>document.getElementById(id),cells={},KEY='tts-uji-'+L.levelNumber;
+let saved={};try{saved=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+let cur=null,pos=null;
+$('j').textContent=L.title;$('g').style.gridTemplateColumns=`repeat(${L.cols},1fr)`;
+const starts=[...new Set(L.clues.map(c=>c.startRow*100+c.startCol))].sort((a,b)=>a-b);
+L.clues.forEach(c=>{c.n=starts.indexOf(c.startRow*100+c.startCol)+1;
+c.keys=[...c.answer].map((h,i)=>{const r=c.startRow+(c.direction=='DOWN'?i:0),k=c.startCol+(c.direction=='ACROSS'?i:0),id=r+','+k;(cells[id]=cells[id]||{h,words:[],v:saved[id]||''}).words.push(c);return id});
+const li=document.createElement('li');li.textContent=`${c.n}. ${c.clue} (${c.answer.length})`;li.onclick=()=>pick(c.keys[0],c);$(c.direction).append(li)});
+for(let r=0;r<L.rows;r++)for(let k=0;k<L.cols;k++){const id=r+','+k,x=cells[id],e=document.createElement(x?'button':'span');$('g').append(e);if(!x)continue;
+e.className='k';x.e=e;const w=x.words.find(c=>c.keys[0]==id);x.num=w?w.n:'';draw(id);
+e.onclick=()=>{let c=x.words.includes(cur)?cur:x.words[0];if(pos==id&&x.words.length>1)c=x.words.find(a=>a!=cur);pick(id,c)}}
+function draw(id){const x=cells[id];x.e.textContent=x.v;if(x.num){const s=document.createElement('small');s.textContent=x.num;x.e.append(s)}}
+function paint(){for(const id in cells){const c=cells[id].e.classList;c.toggle('w',!!cur&&cur.keys.includes(id));c.toggle('s',id==pos)}}
+function pick(id,c){cur=c;pos=id;paint();$('q').textContent=`${c.n} ${c.direction=='DOWN'?'Menurun':'Mendatar'}: ${c.clue} (${c.answer.length} huruf)`;$('i').value=' ';$('i').focus({preventScroll:true})}
+function set(v){const x=cells[pos];x.v=v;x.e.classList.remove('x');draw(pos);$('m').textContent='';saved[pos]=v;try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}}
+function move(d){const n=cur.keys[cur.keys.indexOf(pos)+d];if(n){pos=n;paint()}}
+function back(){if(!cells[pos].v)move(-1);set('')}
+function type(h){set(h);move(1)}
+$('i').addEventListener('keydown',e=>{if(!cur)return;if(e.key=='Backspace'){e.preventDefault();back()}});
+$('i').addEventListener('input',e=>{if(!cur)return;const v=$('i').value;if(e.inputType=='deleteContentBackward')back();else{const h=v.slice(-1).toUpperCase();if(/[A-Z]/.test(h))type(h)}$('i').value=' '});
+$('cek').onclick=()=>{let salah=0,kosong=0;for(const x of Object.values(cells)){const bad=x.v&&x.v!=x.h;x.e.classList.toggle('x',!!bad);if(bad)salah++;if(!x.v)kosong++}
+$('m').textContent=!salah&&!kosong?'Benar semua!':`${salah} huruf salah, ${kosong} kotak masih kosong.`};
+let yakin=0;$('hapus').onclick=()=>{if(!yakin){yakin=1;$('hapus').textContent='Ketuk lagi untuk mengosongkan';setTimeout(()=>{yakin=0;$('hapus').textContent='Kosongkan'},3000);return}
+yakin=0;$('hapus').textContent='Kosongkan';saved={};try{localStorage.removeItem(KEY)}catch(e){}for(const id in cells){cells[id].v='';cells[id].e.classList.remove('x');draw(id)}$('m').textContent=''};
+</script></body></html>
