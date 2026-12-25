@@ -115,5 +115,1787 @@
         "direction": "DOWN"
       }
     ]
+  },
+  {
+    "levelNumber": 2,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 2",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Raja sabana yang gugur di tengah kawanan wildebeest, ayah dari Simba",
+        "answer": "MUFASA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Rongga berisi udara di sekitar hidung yang bisa meradang dan bikin pilek lama",
+        "answer": "SINUS",
+        "startRow": 2,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Museum di Paris yang menyimpan Mona Lisa, dengan piramida kaca di halamannya",
+        "answer": "LOUVRE",
+        "startRow": 5,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Peta hutan luas dengan bioma redwood dan pinus di game dinosaurus Path of Titans",
+        "answer": "PANJURA",
+        "startRow": 7,
+        "startCol": 3,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Organisme mikroskopis yang melayang di laut dan jadi dasar rantai makanan",
+        "answer": "PLANKTON",
+        "startRow": 9,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Aturan Islam tentang hubungan antarmanusia, seperti jual beli dan sewa",
+        "answer": "MUAMALAH",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Cita rasa makanan, ejaan Inggris Britania",
+        "answer": "FLAVOUR",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Palung terdalam di dunia, terletak di Samudra Pasifik",
+        "answer": "MARIANA",
+        "startRow": 3,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Gunung tertinggi di Malaysia, berada di negara bagian Sabah",
+        "answer": "KINABALU",
+        "startRow": 0,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Nama koktail ciptaan Bond yang diambil dari kekasihnya yang tragis",
+        "answer": "VESPER",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 3,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 3",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Mimbar kecil untuk imam membaca buku misa",
+        "answer": "LEGIUM",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Beragam makanan yang disusun sebagai hiasan dalam pesta atau kenduri adat Sunda",
+        "answer": "BACREUK",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Tokoh peri kecil dalam kisah Peter Pan",
+        "answer": "TINKERBELL",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Kota kuno di Sudan yang pernah menjadi pusat Kerajaan KushCacing laut yang hidup di dasar perairan dan bergerak dengan banyak kaki kecil di sepanjang tubuhnya",
+        "answer": "NEREIS",
+        "startRow": 7,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Merek mikroprosesor terkenal buatan perusahaan Intel",
+        "answer": "PENTIUM",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Makhluk gaib penghuni sungai yang dipercaya bertubuh seperti ular bertanduk emas",
+        "answer": "LABATA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Nama salah satu kabupaten di Provinsi Papua Tengah",
+        "answer": "NABIRE",
+        "startRow": 4,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Wadah dari logam untuk menyimpan atau menuangkan air",
+        "answer": "IBRIK",
+        "startRow": 0,
+        "startCol": 3,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Bahan keras hasil vulkanisasi karet dengan kadar belerang tinggi",
+        "answer": "EBONIT",
+        "startRow": 4,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Kota kuno di Sudan yang pernah menjadi pusat Kerajaan Kush",
+        "answer": "MEROE",
+        "startRow": 3,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Dewa matahari dalam mitologi Yunani kuno",
+        "answer": "HELIOS",
+        "startRow": 2,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 4,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 4",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Mutan kuno abadi musuh bebuyutan XMen",
+        "answer": "APOCALYPSE",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Vampir klasik berkepala botak dan bertelinga runcing dalam sejarah film horor",
+        "answer": "NOSFERATU",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Perintah jaringan untuk mengikat layanan ke alamat server tertentu",
+        "answer": "BINDHOST",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Semenanjung di Eropa Tenggara yang dijuluki tong mesiu",
+        "answer": "BALKAN",
+        "startRow": 6,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Simbol bintang bersudut lima yang kerap dikaitkan dengan mistis",
+        "answer": "PENTAGRAM",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Boneka porselen berhantu dari semesta film The Conjuring",
+        "answer": "ANNABELLE",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Sebutan bagi pertapa atau orang suci Islam di Afrika Utara",
+        "answer": "SANTON",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Bangsa bertubuh mungil dari dunia fiksi karya J.R.R. Tolkien",
+        "answer": "HOBBIT",
+        "startRow": 4,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Istilah musik untuk tempo yang sangat lambat dan khidmat",
+        "answer": "LARGO",
+        "startRow": 0,
+        "startCol": 5,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Kirakira harga atau menaruh hati pada seseorang",
+        "answer": "TAKSIR",
+        "startRow": 4,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Satuan energi terkecil yang tidak dapat dibagi lagi dalam fisika",
+        "answer": "KUANTUM",
+        "startRow": 3,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 5,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 5",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Majalah komik mingguan Jepang yang melahirkan seri populer seperti Naruto dan One Piece",
+        "answer": "SHONENJUMP",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Dewi sejarah dalam mitologi Yunani yang juga menjadi nama model mobil keluaran Renault",
+        "answer": "CLIO",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Satuan internasional untuk fluks magnetik yang diambil dari nama fisikawan Jerman",
+        "answer": "WEBER",
+        "startRow": 2,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Wilayah di Eropa Utara yang mencakup Skandinavia, Islandia, dan Finlandia",
+        "answer": "NORDIK",
+        "startRow": 4,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Ruangan besar nan mewah di hotel atau istana untuk acara pesta dansa dan jamuan resmi",
+        "answer": "BALLROOM",
+        "startRow": 7,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Sungai terpanjang di Irlandia yang bermuara ke Samudra Atlantik",
+        "answer": "SHANNON",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Pulau milik Yaman di Laut Arab yang terkenal dengan pohon darah naga berbentuk payung",
+        "answer": "SOCOTRA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Rasi bintang pemburu raksasa yang memiliki tiga bintang sejajar di bagian sabuknya",
+        "answer": "ORION",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Kompleks benteng bersejarah di jantung kota Moskow yang menjadi pusat pemerintahan Rusia",
+        "answer": "KREMLIN",
+        "startRow": 3,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Prosesi adat melamar atau meminang calon mempelai wanita dalam tradisi masyarakat Sumbawa",
+        "answer": "BAKATOAN",
+        "startRow": 2,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Alat pelindung diri yang dipegang di tangan untuk menangkis serangan senjata musuh",
+        "answer": "PERISAI",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 6,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 6",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Tumbuhan yang menumpang hidup pada tanaman lain tanpa mengambil sarinya",
+        "answer": "EPIFIT",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Lapisan pelindung Bumi yang berlubang di kutub",
+        "answer": "OZONE",
+        "startRow": 1,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Air terjun raksasa di perbatasan Argentina-Brasil",
+        "answer": "IGUAZU",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Vampir wanita dalam novel tahun 1872, sebelum Dracula",
+        "answer": "CARMILLA",
+        "startRow": 4,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Anjing penjelajah Italia yang suka naik kereta sendiri",
+        "answer": "LAMPO",
+        "startRow": 6,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Bapak Bangsa India pelopor gerakan perlawanan tanpa kekerasan",
+        "answer": "GANDHI",
+        "startRow": 7,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Kata bahasa Inggris untuk kuburan pada judul film animasi sedih Studio Ghibli",
+        "answer": "GRAVE",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Ibu kota Skotlandia yang punya kastil di atas bukit",
+        "answer": "EDINBURGH",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Tendangan sudut dalam sepak bola",
+        "answer": "CORNER",
+        "startRow": 4,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Brand desain dan furnitur terkenal dari Copenhagen",
+        "answer": "FRAMA",
+        "startRow": 0,
+        "startCol": 3,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Istilah bahasa Inggris untuk jenis batu permata dengan ragam warna terbanyak di dunia",
+        "answer": "TOURMALINE",
+        "startRow": 0,
+        "startCol": 5,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Kota Yunani kuno tempat lahirnya Olimpiade",
+        "answer": "OLYMPIA",
+        "startRow": 3,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Tanaman beracun yang namanya berarti wanita cantik",
+        "answer": "BELLADONNA",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 7,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 7",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Danau Skotlandia yang terkenal dengan legenda monster Nessie",
+        "answer": "LOCHNESS",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Genus ular Asia yang dikenal memiliki sisik berkilau seperti pelangi",
+        "answer": "XENOPELTIS",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Kilau khas yang tampak pada permukaan mineral",
+        "answer": "LUSTER",
+        "startRow": 4,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Benteng pertahanan yang dahulu banyak digunakan di wilayah Rusia",
+        "answer": "OSTROG",
+        "startRow": 6,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Kota di Spanyol yang namanya berkaitan dengan kisah kelahiran Yesus",
+        "answer": "BELEN",
+        "startRow": 7,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Dewa Romawi bermuka dua yang menjadi simbol awal dan akhir",
+        "answer": "JANUS",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Kemewahan yang identik dengan kehidupan serba eksklusif",
+        "answer": "LUXURY",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Gadis dongeng yang meninggalkan sepatu kaca saat pesta dansa",
+        "answer": "CINDERELLA",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Kaisar Prancis yang mengalami kekalahan besar di Waterloo",
+        "answer": "NAPOLEON",
+        "startRow": 0,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Negara Afrika yang seluruh wilayahnya dikelilingi oleh satu negara lain",
+        "answer": "LESOTHO",
+        "startRow": 2,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Kapal perusak Jepang yang tenggelam dalam Pertempuran Pulau Wake pada 1941",
+        "answer": "KISARAGI",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 8,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 8",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Gunung berapi di Selat Sunda yang letusannya pada 1883 mengguncang dunia",
+        "answer": "KRAKATAU",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Ibu kota Zambia yang menjadi pusat pemerintahan negara di Afrika bagian selatan",
+        "answer": "LUSAKA",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Nama etnis dan bahasa yang digunakan di India Selatan dan Sri Lanka",
+        "answer": "TAMIL",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Hamparan daratan raksasa yang menyatukan dua benua terbesar di dunia",
+        "answer": "EURASIA",
+        "startRow": 6,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Gurun luas di Asia yang membentang melintasi Mongolia dan Tiongkok",
+        "answer": "GOBI",
+        "startRow": 8,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Merek Jepang yang terkenal dengan kalkulator dan jam tangan digital",
+        "answer": "CASIO",
+        "startRow": 9,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Dewi mitologi Yunani yang melambangkan hukum dan keadilan",
+        "answer": "THEMIS",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Wilayah Himalaya yang diperebutkan oleh India dan Pakistan",
+        "answer": "KASHMIR",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Karya seni yang terbentuk dari tempelan berbagai bahan berbeda",
+        "answer": "KOLASE",
+        "startRow": 2,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Tarian berpasangan yang identik dengan Argentina dan gerakan penuh gairah",
+        "answer": "TANGO",
+        "startRow": 5,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Kota kuno yang menjadi latar kisah perang legendaris dalam mitologi Yunani",
+        "answer": "TROYA",
+        "startRow": 0,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Kota di Argentina yang dijuluki kota paling selatan di dunia",
+        "answer": "USHUAIA",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 9,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 9",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Rumput laut kering khas Jepang untuk kaldu dashi",
+        "answer": "KOMBU",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Sistem operasi pendahulu Linux, lahir di Bell Labs",
+        "answer": "UNIX",
+        "startRow": 0,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Keju yogurt kental khas Timur Tengah, sering dicocol roti pita",
+        "answer": "LABNEH",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Monolit batu raksasa merah di jantung Australia, sakral bagi suku Anangu",
+        "answer": "ULURU",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Mata uang Turki, juga alat musik petik Yunani kuno",
+        "answer": "LIRA",
+        "startRow": 4,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Dewa api dalam agama Hindu",
+        "answer": "AGNI",
+        "startRow": 6,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Tanaman berduri dengan bunga bulat lonjong, kepalanya dulu dipakai menyisir kain wol",
+        "answer": "TEASEL",
+        "startRow": 7,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Astronom Jerman penemu tiga hukum gerak planet",
+        "answer": "KEPLER",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Gunung berapi aktif di Hawaii, kediaman dewi Pele",
+        "answer": "KILAUEA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Istilah email yang gagal terkirim dan dikembalikan ke pengirim",
+        "answer": "BOUNCE",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Sebutan puitis dalam bahasa Inggris untuk pulau kecil, sering dipakai pada nama pulau di Britania Raya",
+        "answer": "ISLE",
+        "startRow": 6,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Logam golongan IA, seperti natrium dan kalium",
+        "answer": "ALKALI",
+        "startRow": 3,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Dewi cinta dan perang bangsa Babilonia",
+        "answer": "ISTAR",
+        "startRow": 0,
+        "startCol": 8,
+        "direction": "DOWN"
+      },
+      {
+        "id": 14,
+        "number": 14,
+        "clue": "Departemen di kaki Pegunungan Pyrenees, Prancis selatan",
+        "answer": "ARIEGE",
+        "startRow": 4,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 10,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 10",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Dewi alam baka dalam mitologi Mesopotamia yang menguasai dunia bawah (Sumeria)",
+        "answer": "ERESHKIGAL",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Program yang menerjemahkan kode sumber menjadi bahasa mesin (Inggris)",
+        "answer": "COMPILER",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Istilah untuk pembuatan ulang sebuah film atau gim legendaris (Inggris)",
+        "answer": "REMAKE",
+        "startRow": 4,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Perspektif kamera di belakang karakter dalam gim PUBG yang memperluas jangkauan pandang ke sekitar",
+        "answer": "TPP",
+        "startRow": 5,
+        "startCol": 7,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Prajurit berkuda bersejarah yang memadukan mobilitas kavaleri dengan taktik infanteri",
+        "answer": "DRAGOON",
+        "startRow": 6,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Pemimpin tertinggi Uni Soviet pada era Perang Dunia II yang identik dengan industrialisasi terpusat",
+        "answer": "STALIN",
+        "startRow": 8,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Istana di Solna, Swedia, yang menjadi kediaman Putri Mahkota Victoria",
+        "answer": "HAGA",
+        "startRow": 9,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Bulan Saturnus yang memancarkan geiser air dari kutub selatannya",
+        "answer": "ENCELADUS",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Laut pedalaman yang memisahkan daratan Eropa dan Asia di Turki",
+        "answer": "MARMARA",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Raja para dewa Nordik yang mengorbankan matanya untuk mendapatkan kebijaksanaan",
+        "answer": "ODIN",
+        "startRow": 6,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Satuan waktu dalam kosmologi Hindu yang setara dengan 4,32 miliar tahun",
+        "answer": "KALPA",
+        "startRow": 0,
+        "startCol": 5,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Batu permata merah tua yang namanya berasal dari buah delima",
+        "answer": "GARNET",
+        "startRow": 0,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Rasi bintang utara sekaligus nama kucing liar berbulu lebat",
+        "answer": "LYNX",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      },
+      {
+        "id": 14,
+        "number": 14,
+        "clue": "Kota kuno yang dipahat langsung pada tebing batu pasir merah di Yordania",
+        "answer": "PETRA",
+        "startRow": 5,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 11,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 11",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Peradaban kuno di Yordania selatan yang terkenal mahir memahat bangunan megah langsung pada tebing batu karang",
+        "answer": "NABATH",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Kelompok hewan amfibi tak berekor yang mencakup katak dan kodok",
+        "answer": "ANURA",
+        "startRow": 1,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Wadah kaca berbentuk kerucut di laboratorium kimia",
+        "answer": "ERLENMEYER",
+        "startRow": 3,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Minuman susu fermentasi probiotik yang mirip yogurt",
+        "answer": "KEFIR",
+        "startRow": 5,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Nama internasional untuk unsur logam seng",
+        "answer": "ZINC",
+        "startRow": 5,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Insinyur Jerman penemu mesin Diesel (nama depan)",
+        "answer": "RUDOLF",
+        "startRow": 7,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Biji-bijian pokok khas Etiopia bahan pembuat roti injera",
+        "answer": "TEFF",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Nama tahta Firaun Pepi II dari Mesir Kuno",
+        "answer": "NEFERKARE",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Dewa badai bangsa Kanaan kuno (juga berarti kebas atau mati rasa)",
+        "answer": "BAAL",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Merek obat medis pereda nyeri dan radang sendi",
+        "answer": "RELAF",
+        "startRow": 5,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Tanaman dan minuman ritual suci dalam tradisi Persia kuno",
+        "answer": "HAOMA",
+        "startRow": 0,
+        "startCol": 5,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Suku asli wilayah kutub Arktik yang tinggal di rumah es iglo",
+        "answer": "INUIT",
+        "startRow": 5,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Zodiak berlambang kambing bertanduk dengan ekor ikan",
+        "answer": "CAPRICORN",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 12,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 12",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Batu giok hijau yang sangat dihormati dalam budaya Tiongkok kuno",
+        "answer": "JADE",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Jamur putih panjang dan ramping yang populer di masakan Jepang",
+        "answer": "ENOKI",
+        "startRow": 0,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Hiu raksasa purba pemuncak rantai makanan samudra yang telah punah",
+        "answer": "MEGALODON",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Bijih mineral kemerahan bahan baku utama aluminium (ejaan tidak baku)",
+        "answer": "BOKSIT",
+        "startRow": 4,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Campuran tepung dan mentega pengental saus klasik dari kuliner Prancis",
+        "answer": "ROUX",
+        "startRow": 5,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Cawan suci legendaris yang diburu Ksatria Meja Bundar di Inggris",
+        "answer": "GRAIL",
+        "startRow": 7,
+        "startCol": 3,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Kepercayaan purba bahwa benda memiliki kekuatan gaib di dalamnya",
+        "answer": "DYNAMISMUS",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Teluk di Bali selatan, Indonesia yang terkenal wisata kuliner hidangan laut",
+        "answer": "JIMBARAN",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Danau buatan raksasa di Panama jalur utama pelayaran Terusan Panama",
+        "answer": "GATUN",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Satuan berat sistem metrik untuk menimbang emas atau bahan kue",
+        "answer": "GRAM",
+        "startRow": 6,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Buah asam kecil khas Filipina sering jadi penyedap masakan berkuah",
+        "answer": "KAMIAS",
+        "startRow": 4,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Sup tulang sumsum sapi berkuah asam khas wilayah Visayas di Filipina",
+        "answer": "KANSI",
+        "startRow": 0,
+        "startCol": 8,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Makam kuno bundar berkubah meruncing dari peradaban Yunani Mikenai",
+        "answer": "THOLOS",
+        "startRow": 4,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 13,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 13",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Keluarga ular berbisa bertaring pendek di depan, termasuk kobra dan mamba",
+        "answer": "ELAPIDAE",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Tugu batu Romawi kuno penanda batas properti atau makam",
+        "answer": "CIPPO",
+        "startRow": 2,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Kereta roda dua ditarik kuda, kendaraan tradisional Minangkabau",
+        "answer": "BENDI",
+        "startRow": 3,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Danau garam hipersalin di Iran barat laut",
+        "answer": "URMIA",
+        "startRow": 4,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Pawai barisan atau defile pada upacara dan perayaan",
+        "answer": "PARADE",
+        "startRow": 6,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Minuman fermentasi kulit nanas khas Meksiko",
+        "answer": "TEPACHE",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Sempoa, alat hitung kuno berangka manik-manik",
+        "answer": "ABAKUS",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Objek yang digunakan aktor di atas panggung atau layar",
+        "answer": "PROP",
+        "startRow": 6,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Satelit alami Saturnus yang berperan menjaga struktur cincin F planet tersebut",
+        "answer": "PANDORA",
+        "startRow": 0,
+        "startCol": 3,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Negara bagian AS di Pegunungan Rocky, ibu kota Salt Lake City",
+        "answer": "UTAH",
+        "startRow": 4,
+        "startCol": 5,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Nama Spanyol untuk jenderal Romawi rival Julius Caesar",
+        "answer": "POMPEYO",
+        "startRow": 2,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Daftar istilah alfabetis yang dilengkapi definisinya",
+        "answer": "GLOSARIUM",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 14,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 14",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Ketakutan berlebihan terhadap ketinggian",
+        "answer": "AKROFOBIA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Kambing liar pegunungan yang terkenal dengan tanduk panjang melengkung",
+        "answer": "IBEX",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Dalam cerita rakyat Jerman, makhluk air berwujud perempuan yang hidup di sungai atau danau",
+        "answer": "NIXIE",
+        "startRow": 2,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Kapal penumpang Inggris yang tenggelam dalam pelayaran perdananya pada tahun 1912",
+        "answer": "TITANIC",
+        "startRow": 4,
+        "startCol": 3,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Sungai besar di Asia Barat yang mengalir melalui Turki dan Irak",
+        "answer": "TIGRIS",
+        "startRow": 6,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Genus dinosaurus dari Mongolia yang fosilnya ditemukan sedang mengerami telur",
+        "answer": "CITIPATI",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Garis dalam matematika yang didekati oleh suatu kurva",
+        "answer": "ASIMTOT",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Kue kukus tradisional India yang dibuat dari adonan beras dan kacang urad",
+        "answer": "IDLI",
+        "startRow": 6,
+        "startCol": 1,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Kisi-kisi besi yang biasa dipasang pada jendela sebagai pengaman",
+        "answer": "TERALI",
+        "startRow": 4,
+        "startCol": 3,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Minuman seduhan herbal yang dibuat dari daun, bunga, atau bagian tumbuhan lainnya",
+        "answer": "TISANA",
+        "startRow": 4,
+        "startCol": 5,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Mobil MPV tujuh penumpang produksi Daihatsu yang populer di Indonesia",
+        "answer": "XENIA",
+        "startRow": 2,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Nama belakang kartografer yang menciptakan proyeksi peta dunia berbentuk silinder pada abad ke-16",
+        "answer": "MERCATOR",
+        "startRow": 1,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 15,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 15",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Istilah Leti dari Maluku Barat Daya untuk melumurkan santan atau gula pada bibit agar buahnya manis",
+        "answer": "RAAMINA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Kue beras panggang beralas daun pisang khas Filipina saat Natal",
+        "answer": "BIBINGKA",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Istilah Blagar untuk bisul di kepala",
+        "answer": "KORAS",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Huruf kedua alfabet Yunani sekaligus tahap uji coba perangkat lunak",
+        "answer": "BETA",
+        "startRow": 4,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Dalam bahasa Jawa sebutan untuk tunas di antara daun dan batang tembakau",
+        "answer": "SOGLENG",
+        "startRow": 6,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Teknik melukis dinding pada plester basah (ejaan asing)",
+        "answer": "FRESCO",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Kemeja atau tunik panjang tradisional rakyat Rusia",
+        "answer": "RUBAKHA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Kata yang berasal dari daerah NTT untuk karet mentah yang baru disadap",
+        "answer": "AMBARAS",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Nama kuno Sungai Amu Darya di Asia Tengah",
+        "answer": "OXUS",
+        "startRow": 6,
+        "startCol": 3,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Peralihan irama dari lambat ke cepat dalam karawitan",
+        "answer": "NESEG",
+        "startRow": 2,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Kota Belanda tempat perjanjian 1667 penukaran New Amsterdam dengan Suriname",
+        "answer": "BREDA",
+        "startRow": 4,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Pusaran arus samudra raksasa tempat terkumpulnya sampah laut",
+        "answer": "GYRE",
+        "startRow": 6,
+        "startCol": 8,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Pohon Afrika berbatang raksasa penyimpan air saat musim kering",
+        "answer": "BAOBAB",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 16,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 16",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Ordo duyung dan manati yang namanya terinspirasi makhluk mitologi Siren",
+        "answer": "SIRENIA",
+        "startRow": 0,
+        "startCol": 3,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Istilah Oirata untuk pembuat sopi, minuman keras nira khas Maluku",
+        "answer": "TUAPAIN",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Minyak wangi nabati, umumnya sulingan kelopak bunga mawar",
+        "answer": "ATAR",
+        "startRow": 3,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Padat, pejal, dan berat; makna lainnya adalah tenang atau diam",
+        "answer": "ANTAP",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Mantan regulator telekomunikasi Inggris sebelum dilebur menjadi Ofcom",
+        "answer": "OFTEL",
+        "startRow": 6,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Kata klasik bermakna senang, gembira, atau sukacita",
+        "answer": "ARSA",
+        "startRow": 7,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Suku asli Pulau Hokkaido yang mendiami Jepang bagian utara",
+        "answer": "AINU",
+        "startRow": 8,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Gelombang tunggal yang menjaga bentuk dan kecepatannya saat merambat",
+        "answer": "SOLITON",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Muara sungai setengah tertutup tempat bertemunya air tawar dan laut",
+        "answer": "ESTUARI",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Gabungan tujuh anak sungai Himalaya di Nepal sebelum menjadi Sungai Kosi",
+        "answer": "SAPTAKOSHI",
+        "startRow": 0,
+        "startCol": 3,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Kebudayaan prasejarah Levant perintis permukiman menetap dan roti pipih awal",
+        "answer": "NATUFIAN",
+        "startRow": 2,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Pulau sekaligus gaya wiski single malt Skotlandia beraroma asap gambut",
+        "answer": "ISLAY",
+        "startRow": 0,
+        "startCol": 8,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Bagian atas tulang panggul, juga nama Latin kota kuno Troya",
+        "answer": "ILIUM",
+        "startRow": 5,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
   }
 ]

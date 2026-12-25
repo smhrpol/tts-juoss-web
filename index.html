@@ -1,59 +1,688 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>TTS Juoss Web Uji Coba</title>
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fdf6ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1410" media="(prefers-color-scheme: dark)">
+<title>TTS Juoss Web Uji Coba</title>
 <meta name="claude:search" content="Teka-teki silang berbahasa Indonesia versi web. Pemain mengetuk kotak, membaca soal, mengisi dengan keyboard, lalu mengecek jawaban.">
 <style>
-:root{--bg:#f8fafc;--c:#fff;--t:#0f172a;--l:#cbd5e1;--h:#e2e8f0;--a:#1e293b;--at:#fff;--e:#c62828;color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f172a;--c:#1e293b;--t:#f1f5f9;--l:#475569;--h:#334155;--a:#fbbf24;--at:#0f172a;--e:#f87171;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0f172a;--c:#1e293b;--t:#f1f5f9;--l:#475569;--h:#334155;--a:#fbbf24;--at:#0f172a;--e:#f87171;color-scheme:dark}
-:root{padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-body{margin:0;background:var(--bg);color:var(--t);font-family:system-ui,sans-serif}
-main{max-width:460px;margin:auto;padding:12px}h1{font-size:1.2rem;margin:0 0 12px}
-#g{display:grid;gap:3px;position:relative}
-.k{aspect-ratio:1;border:1px solid var(--l);border-radius:5px;background:var(--c);color:var(--t);font:700 min(5vw,22px) system-ui;padding:0;position:relative}
-.k small{position:absolute;left:2px;top:0;font-size:9px;font-weight:400}
-.k.w{background:var(--h)}.k.s{background:var(--a);color:var(--at)}.k.x{border:2px solid var(--e);color:var(--e)}.k.s.x{color:var(--at)}
-#i{position:fixed;left:0;top:50%;opacity:0;width:1px;height:1px;font-size:16px}
-#q{position:sticky;bottom:env(safe-area-inset-bottom,0);background:var(--c);border:1px solid var(--l);border-radius:10px;padding:10px;margin-top:12px;min-height:3em}
-button.b{background:var(--a);color:var(--at);border:0;border-radius:8px;padding:10px 14px;margin:10px 8px 0 0;font-weight:600}
-select{font-size:16px;padding:8px;border-radius:8px;background:var(--c);color:var(--t);border:1px solid var(--l)}
-li{margin:4px 0;cursor:pointer}
-</style></head><body><main><h1 id="j">TTS Juoss</h1><p><select id="kt" aria-label="Kategori"></select> <select id="lv" aria-label="Level"></select></p><p id="er" role="alert"></p><div id="g"></div><input id="i" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Ketik huruf">
-<div id="q">Ketuk salah satu kotak untuk mulai.</div>
-<button class="b" id="cek">Cek jawaban</button><button class="b" id="hapus">Kosongkan</button><p id="m" role="status"></p>
-<h2>Mendatar</h2><ul id="ACROSS"></ul><h2>Menurun</h2><ul id="DOWN"></ul></main>
+:root{
+  --bg-app:#fdf6ee;
+  --surface-container:#ece1d3;
+  --surface-clue:#efe5d9;
+  --surface-clue-btn:#e5d6c5;
+  --surface-pill:#f7efe5;
+  --cell-bg:#ffffff;
+  --cell-border:#e0d5c8;
+  --cell-word-active:#f5ceb0;
+  --cell-word-border:#e5b794;
+  --cell-focused:#e35205;
+  --cell-focused-border:#3b2618;
+  --accent-primary:#e35205;
+  --accent-hover:#c94704;
+  --text-primary:#3b2618;
+  --text-muted:#6e5340;
+  --text-on-accent:#ffffff;
+  --error:#c62828;
+  --error-bg:#fde8e8;
+  --ok:#2e6f40;
+  --ok-bg:#e7f4ea;
+  --shadow-clue:0 3px 12px rgba(59,38,24,.10);
+  --select-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%233b2618' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  color-scheme:light;
+  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg-app:#1b1410;
+    --surface-container:#2a201a;
+    --surface-clue:#2f241d;
+    --surface-clue-btn:#3d2e25;
+    --surface-pill:#2f241d;
+    --cell-bg:#362921;
+    --cell-border:#4d3b30;
+    --cell-word-active:#5a3826;
+    --cell-word-border:#7c4f37;
+    --cell-focused:#e85d1a;
+    --cell-focused-border:#fde8d7;
+    --accent-primary:#e85d1a;
+    --accent-hover:#f27031;
+    --text-primary:#f6ebe0;
+    --text-muted:#c2aa96;
+    --text-on-accent:#ffffff;
+    --error:#f87171;
+    --error-bg:#442222;
+    --ok:#6ee7a0;
+    --ok-bg:#1f3928;
+    --shadow-clue:0 3px 14px rgba(0,0,0,.35);
+    --select-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23f6ebe0' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    color-scheme:dark;
+  }
+}
+:root[data-theme=dark]{
+  --bg-app:#1b1410;
+  --surface-container:#2a201a;
+  --surface-clue:#2f241d;
+  --surface-clue-btn:#3d2e25;
+  --surface-pill:#2f241d;
+  --cell-bg:#362921;
+  --cell-border:#4d3b30;
+  --cell-word-active:#5a3826;
+  --cell-word-border:#7c4f37;
+  --cell-focused:#e85d1a;
+  --cell-focused-border:#fde8d7;
+  --accent-primary:#e85d1a;
+  --accent-hover:#f27031;
+  --text-primary:#f6ebe0;
+  --text-muted:#c2aa96;
+  --text-on-accent:#ffffff;
+  --error:#f87171;
+  --error-bg:#442222;
+  --ok:#6ee7a0;
+  --ok-bg:#1f3928;
+  --shadow-clue:0 3px 14px rgba(0,0,0,.35);
+  --select-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23f6ebe0' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg-app);
+  color:var(--text-primary);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+main{
+  max-width:460px;
+  margin:0 auto;
+  padding:8px 10px 28px;
+}
+
+/* Header satu baris: judul di kiri, pemilihan paket & level di kanan */
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:8px;
+  min-height:36px;
+}
+#j{
+  flex:1 1 auto;
+  min-width:0;
+  margin:0;
+  font-size:clamp(.98rem,4.2vw,1.15rem);
+  font-weight:800;
+  letter-spacing:-.01em;
+  line-height:1.2;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.selectors{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  flex:0 1 auto;
+  min-width:0;
+}
+select{
+  appearance:none;
+  -webkit-appearance:none;
+  font-family:inherit;
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--text-primary);
+  background-color:var(--surface-pill);
+  background-image:var(--select-arrow);
+  background-repeat:no-repeat;
+  background-position:right 7px center;
+  background-size:11px;
+  border:1.5px solid var(--cell-focused-border);
+  border-radius:999px;
+  padding:5px 22px 5px 10px;
+  line-height:1.2;
+  cursor:pointer;
+  outline:none;
+  transition:border-color .15s ease,background-color .15s ease;
+}
+select:focus-visible{
+  border-color:var(--accent-primary);
+  box-shadow:0 0 0 2px rgba(227,82,5,.25);
+}
+#kt{max-width:118px;text-overflow:ellipsis}
+#lv{flex-shrink:0}
+
+#er{
+  margin:0 0 8px;
+  padding:8px 10px;
+  border-radius:10px;
+  background:var(--error-bg);
+  color:var(--error);
+  font-size:13px;
+  font-weight:600;
+}
+#er:empty{display:none}
+
+/* Grid TTS */
+#g{
+  display:grid;
+  gap:3.5px;
+  padding:5px;
+  background:var(--surface-container);
+  border-radius:14px;
+  position:relative;
+  scroll-margin-top:8px;
+}
+#g > span{
+  aspect-ratio:1;
+  pointer-events:none;
+}
+.k{
+  aspect-ratio:1;
+  width:100%;
+  border:1.5px solid var(--cell-border);
+  border-radius:6px;
+  background:var(--cell-bg);
+  color:var(--text-primary);
+  font:800 min(5.2vw,22px)/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:0;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  user-select:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .12s ease,border-color .12s ease,color .12s ease;
+}
+.k small{
+  position:absolute;
+  left:2.5px;
+  top:1.5px;
+  font-size:8.5px;
+  font-weight:700;
+  line-height:1;
+  color:var(--text-muted);
+  pointer-events:none;
+}
+.k.w{
+  background:var(--cell-word-active);
+  border-color:var(--cell-word-border);
+}
+.k.w small{color:var(--text-primary);opacity:.8}
+.k.s{
+  background:var(--cell-focused);
+  border:2px solid var(--cell-focused-border);
+  color:var(--text-on-accent);
+  z-index:2;
+}
+.k.s small{color:rgba(255,255,255,.9);opacity:1}
+.k.x,.k.w.x{
+  background:var(--error-bg);
+  border:2px solid var(--error);
+  color:var(--error);
+}
+.k.s.x{
+  background:var(--error);
+  border:2px solid var(--cell-focused-border);
+  color:var(--text-on-accent);
+}
+.k.s.x small{color:rgba(255,255,255,.9)}
+
+#i{
+  position:fixed;
+  left:0;
+  top:50%;
+  opacity:0;
+  width:1px;
+  height:1px;
+  font-size:16px;
+  border:0;
+  padding:0;
+  pointer-events:none;
+}
+
+/* Kotak soal sticky dengan tombol panah > */
+#q{
+  position:sticky;
+  bottom:calc(env(safe-area-inset-bottom,0px) + 8px);
+  z-index:10;
+  display:flex;
+  align-items:stretch;
+  margin-top:10px;
+  min-height:56px;
+  background:var(--surface-clue);
+  border:1px solid var(--cell-border);
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:var(--shadow-clue);
+}
+#qt{
+  flex:1;
+  display:flex;
+  align-items:center;
+  padding:10px 12px;
+  font-size:13.5px;
+  font-weight:600;
+  line-height:1.38;
+  color:var(--text-primary);
+  cursor:pointer;
+}
+#next{
+  flex:0 0 44px;
+  border:0;
+  border-left:1px solid var(--cell-border);
+  background:var(--surface-clue-btn);
+  color:var(--text-primary);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .12s ease;
+}
+#next:active{background:var(--cell-word-active)}
+
+/* Tombol aksi */
+.actions{
+  display:flex;
+  gap:8px;
+  margin-top:10px;
+}
+button.b{
+  flex:1;
+  font-family:inherit;
+  font-size:14px;
+  font-weight:700;
+  border-radius:10px;
+  padding:10px 12px;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .12s ease,border-color .12s ease,transform .08s ease;
+}
+button.b:active{transform:scale(.98)}
+#cek{
+  background:var(--accent-primary);
+  color:var(--text-on-accent);
+  border:1.5px solid var(--accent-primary);
+}
+#cek:hover{background:var(--accent-hover)}
+#hapus{
+  background:var(--surface-pill);
+  color:var(--text-primary);
+  border:1.5px solid var(--cell-border);
+}
+#hapus.confirm{
+  background:var(--error-bg);
+  color:var(--error);
+  border-color:var(--error);
+}
+
+#m{
+  margin:10px 0 0;
+  padding:8px 12px;
+  border-radius:10px;
+  font-size:13.5px;
+  font-weight:700;
+  background:var(--surface-clue);
+  color:var(--text-primary);
+}
+#m:empty{display:none}
+#m.ok{background:var(--ok-bg);color:var(--ok)}
+#m.warn{background:var(--error-bg);color:var(--error)}
+
+/* Daftar soal */
+.clue-section{
+  margin-top:18px;
+}
+.clue-section h2{
+  margin:0 0 8px;
+  font-size:.95rem;
+  font-weight:800;
+  letter-spacing:.02em;
+  text-transform:uppercase;
+  color:var(--text-muted);
+}
+.clue-list{
+  list-style:none;
+  margin:0;
+  padding:6px;
+  background:var(--surface-container);
+  border-radius:12px;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+.clue-list li{
+  padding:8px 10px;
+  border-radius:8px;
+  background:var(--cell-bg);
+  border:1px solid var(--cell-border);
+  border-left:3px solid transparent;
+  font-size:13.5px;
+  line-height:1.38;
+  cursor:pointer;
+  transition:background-color .12s ease,border-color .12s ease;
+}
+.clue-list li.active{
+  background:var(--cell-word-active);
+  border-color:var(--cell-word-border);
+  border-left-color:var(--accent-primary);
+  font-weight:600;
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="topbar">
+    <h1 id="j">TTS Juoss</h1>
+    <div class="selectors">
+      <select id="kt" aria-label="Kategori"></select>
+      <select id="lv" aria-label="Level"></select>
+    </div>
+  </header>
+
+  <p id="er" role="alert"></p>
+  <div id="g"></div>
+  <input id="i" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Ketik huruf">
+
+  <div id="q">
+    <div id="qt">Memuat soal...</div>
+    <button type="button" id="next" aria-label="Soal berikutnya" title="Soal berikutnya">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 6 15 12 9 18"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <div class="actions">
+    <button type="button" class="b" id="cek">Cek jawaban</button>
+    <button type="button" class="b" id="hapus">Kosongkan</button>
+  </div>
+  <p id="m" role="status"></p>
+
+  <section class="clue-section">
+    <h2>Mendatar</h2>
+    <ul id="ACROSS" class="clue-list"></ul>
+  </section>
+  <section class="clue-section">
+    <h2>Menurun</h2>
+    <ul id="DOWN" class="clue-list"></ul>
+  </section>
+</main>
+
 <script>
 let L,file,data=[];
 const $=id=>document.getElementById(id),cells={},KEYS=()=>'tts-'+file+'-'+L.levelNumber;
-let saved={};
-let cur=null,pos=null;
-function load(level){L=level;cur=pos=null;saved={};try{saved=JSON.parse(localStorage.getItem(KEYS()))||{}}catch(e){}
-for(const id in cells)delete cells[id];$('g').textContent=$('ACROSS').textContent=$('DOWN').textContent=$('m').textContent='';$('q').textContent='Ketuk salah satu kotak untuk mulai.';
-$('j').textContent=L.title;$('g').style.gridTemplateColumns=`repeat(${L.cols},1fr)`;
-const starts=[...new Set(L.clues.map(c=>c.startRow*100+c.startCol))].sort((a,b)=>a-b);
-L.clues.forEach(c=>{c.n=starts.indexOf(c.startRow*100+c.startCol)+1;
-c.keys=[...c.answer].map((h,i)=>{const r=c.startRow+(c.direction=='DOWN'?i:0),k=c.startCol+(c.direction=='ACROSS'?i:0),id=r+','+k;(cells[id]=cells[id]||{h,words:[],v:saved[id]||''}).words.push(c);return id});
-const li=document.createElement('li');li.textContent=`${c.n}. ${c.clue} (${c.answer.length})`;li.onclick=()=>pick(c.keys[0],c);$(c.direction).append(li)});
-for(let r=0;r<L.rows;r++)for(let k=0;k<L.cols;k++){const id=r+','+k,x=cells[id],e=document.createElement(x?'button':'span');$('g').append(e);if(!x)continue;
-e.className='k';x.e=e;const w=x.words.find(c=>c.keys[0]==id);x.num=w?w.n:'';draw(id);
-e.onclick=()=>{let c=x.words.includes(cur)?cur:x.words[0];if(pos==id&&x.words.length>1)c=x.words.find(a=>a!=cur);pick(id,c)}}
+let saved={},cur=null,pos=null,orderedClues=[];
+let yakin=0,hapusTimer=null,justBack=false;
+
+function resetHapusBtn(){
+  yakin=0;
+  clearTimeout(hapusTimer);
+  hapusTimer=null;
+  $('hapus').textContent='Kosongkan';
+  $('hapus').classList.remove('confirm');
 }
-function draw(id){const x=cells[id];x.e.textContent=x.v;if(x.num){const s=document.createElement('small');s.textContent=x.num;x.e.append(s)}}
-function paint(){for(const id in cells){const c=cells[id].e.classList;c.toggle('w',!!cur&&cur.keys.includes(id));c.toggle('s',id==pos)}}
-function pick(id,c){cur=c;pos=id;paint();$('q').textContent=`${c.n} ${c.direction=='DOWN'?'Menurun':'Mendatar'}: ${c.clue} (${c.answer.length} huruf)`;$('i').value=' ';$('i').focus({preventScroll:true})}
-function set(v){const x=cells[pos];x.v=v;x.e.classList.remove('x');draw(pos);$('m').textContent='';saved[pos]=v;try{localStorage.setItem(KEYS(),JSON.stringify(saved))}catch(e){}}
-function move(d){const n=cur.keys[cur.keys.indexOf(pos)+d];if(n){pos=n;paint()}}
-function back(){if(!cells[pos].v)move(-1);set('')}
-function type(h){set(h);move(1)}
-$('i').addEventListener('keydown',e=>{if(!cur)return;if(e.key=='Backspace'){e.preventDefault();back()}});
-$('i').addEventListener('input',e=>{if(!cur)return;const v=$('i').value;if(e.inputType=='deleteContentBackward')back();else{const h=v.slice(-1).toUpperCase();if(/[A-Z]/.test(h))type(h)}$('i').value=' '});
-$('cek').onclick=()=>{let salah=0,kosong=0;for(const x of Object.values(cells)){const bad=x.v&&x.v!=x.h;x.e.classList.toggle('x',!!bad);if(bad)salah++;if(!x.v)kosong++}
-$('m').textContent=!salah&&!kosong?'Benar semua!':`${salah} huruf salah, ${kosong} kotak masih kosong.`};
-let yakin=0;$('hapus').onclick=()=>{if(!yakin){yakin=1;$('hapus').textContent='Ketuk lagi untuk mengosongkan';setTimeout(()=>{yakin=0;$('hapus').textContent='Kosongkan'},3000);return}
-yakin=0;$('hapus').textContent='Kosongkan';saved={};try{localStorage.removeItem(KEYS())}catch(e){}for(const id in cells){cells[id].v='';cells[id].e.classList.remove('x');draw(id)}$('m').textContent=''};
-const KATEGORI=[['Mudah','levels_mudah.json'],['Sedang','levels_sedang.json'],['Sulit','levels_sulit.json'],['Lucu: Mode Halu','levels_halu.json']];
-async function ambil(f){const r=await fetch(f,{cache:'no-cache'});if(!r.ok)return null;return r.json()}
-function pakai(f,d){file=f;data=d;$('lv').textContent='';d.forEach((l,n)=>$('lv').add(new Option('Level '+l.levelNumber,n)));load(d[0])}
+
+function load(level){
+  if(!level)return;
+  L=level;
+  cur=pos=null;
+  orderedClues=[];
+  saved={};
+  resetHapusBtn();
+  try{saved=JSON.parse(localStorage.getItem(KEYS()))||{}}catch(e){}
+  for(const id in cells)delete cells[id];
+  $('g').textContent=$('ACROSS').textContent=$('DOWN').textContent=$('m').textContent='';
+  $('m').className='';
+  $('qt').textContent='Ketuk salah satu kotak untuk mulai.';
+  const title=L.title||('Level '+L.levelNumber);
+  $('j').textContent=title;
+  $('j').title=title;
+  $('g').style.gridTemplateColumns=`repeat(${L.cols},1fr)`;
+
+  const starts=[...new Set(L.clues.map(c=>c.startRow*100+c.startCol))].sort((a,b)=>a-b);
+  L.clues.forEach(c=>{
+    c.n=starts.indexOf(c.startRow*100+c.startCol)+1;
+    c.keys=[...c.answer].map((h,i)=>{
+      const r=c.startRow+(c.direction=='DOWN'?i:0);
+      const k=c.startCol+(c.direction=='ACROSS'?i:0);
+      const id=r+','+k;
+      (cells[id]=cells[id]||{h,words:[],v:saved[id]||''}).words.push(c);
+      return id;
+    });
+  });
+
+  orderedClues=L.clues.slice().sort((a,b)=>{
+    if(a.direction!==b.direction)return a.direction=='ACROSS'?-1:1;
+    return a.n-b.n;
+  });
+
+  orderedClues.forEach(c=>{
+    const li=document.createElement('li');
+    li.textContent=`${c.n}. ${c.clue} (${c.answer.length})`;
+    li.onclick=()=>{
+      pick(c.keys[0],c);
+      $('g').scrollIntoView({behavior:'smooth',block:'nearest'});
+    };
+    c.li=li;
+    $(c.direction).append(li);
+  });
+
+  for(let r=0;r<L.rows;r++){
+    for(let k=0;k<L.cols;k++){
+      const id=r+','+k,x=cells[id],e=document.createElement(x?'button':'span');
+      $('g').append(e);
+      if(!x)continue;
+      e.type='button';
+      e.className='k';
+      x.e=e;
+      const w=x.words.find(c=>c.keys[0]==id);
+      x.num=w?w.n:'';
+      draw(id);
+      e.onclick=()=>{
+        let c=x.words.includes(cur)?cur:x.words[0];
+        if(pos==id&&x.words.length>1)c=x.words.find(a=>a!=cur);
+        pick(id,c);
+      };
+    }
+  }
+}
+
+function draw(id){
+  const x=cells[id];
+  x.e.textContent=x.v;
+  if(x.num){
+    const s=document.createElement('small');
+    s.textContent=x.num;
+    x.e.append(s);
+  }
+}
+
+function paint(){
+  for(const id in cells){
+    const c=cells[id].e.classList;
+    c.toggle('w',!!cur&&cur.keys.includes(id));
+    c.toggle('s',id==pos);
+  }
+  orderedClues.forEach(c=>{
+    if(c.li)c.li.classList.toggle('active',c===cur);
+  });
+}
+
+function pick(id,c){
+  cur=c;
+  pos=id;
+  paint();
+  $('qt').textContent=`${c.n} ${c.direction=='DOWN'?'Menurun':'Mendatar'}: ${c.clue} (${c.answer.length} huruf)`;
+  $('i').value=' ';
+  $('i').focus({preventScroll:true});
+}
+
+function nextClue(step){
+  if(!orderedClues.length)return;
+  const idx=cur?orderedClues.indexOf(cur):-1;
+  const c=orderedClues[(idx+step+orderedClues.length)%orderedClues.length];
+  const firstEmpty=c.keys.find(id=>!cells[id].v);
+  pick(firstEmpty||c.keys[0],c);
+}
+
+function moveDir(dr,dc){
+  if(!pos||!cur)return;
+  const p=pos.split(',');
+  const tid=(Number(p[0])+dr)+','+(Number(p[1])+dc);
+  const t=cells[tid];
+  if(!t)return;
+  const wanted=dr!==0?'DOWN':'ACROSS';
+  const nc=(t.words.includes(cur)&&cur.direction==wanted)
+    ?cur
+    :(t.words.find(w=>w.direction==wanted)||t.words[0]);
+  pick(tid,nc);
+}
+
+function set(v){
+  const x=cells[pos];
+  x.v=v;
+  x.e.classList.remove('x');
+  draw(pos);
+  $('m').textContent='';
+  $('m').className='';
+  saved[pos]=v;
+  try{localStorage.setItem(KEYS(),JSON.stringify(saved))}catch(e){}
+}
+
+function move(d){
+  const n=cur.keys[cur.keys.indexOf(pos)+d];
+  if(n){pos=n;paint()}
+}
+
+function back(){
+  if(!cells[pos].v)move(-1);
+  set('');
+}
+
+function type(h){
+  set(h);
+  move(1);
+}
+
+$('next').onclick=()=>nextClue(1);
+$('qt').onclick=()=>{
+  if(pos&&cells[pos]&&cells[pos].words.length>1){
+    const other=cells[pos].words.find(a=>a!=cur);
+    if(other)pick(pos,other);
+  }
+};
+
+$('i').addEventListener('keydown',e=>{
+  if(!cur)return;
+  if(e.key=='Backspace'){
+    e.preventDefault();
+    justBack=true;
+    back();
+    setTimeout(()=>{justBack=false},0);
+  }else if(e.key=='ArrowRight'){e.preventDefault();moveDir(0,1)}
+  else if(e.key=='ArrowLeft'){e.preventDefault();moveDir(0,-1)}
+  else if(e.key=='ArrowDown'){e.preventDefault();moveDir(1,0)}
+  else if(e.key=='ArrowUp'){e.preventDefault();moveDir(-1,0)}
+  else if(e.key=='Tab'||e.key=='Enter'){e.preventDefault();nextClue(e.shiftKey?-1:1)}
+});
+
+$('i').addEventListener('input',e=>{
+  if(!cur)return;
+  const v=$('i').value;
+  if(e.inputType=='deleteContentBackward'){
+    if(!justBack)back();
+  }else{
+    const h=v.slice(-1).toUpperCase();
+    if(/^[A-Z]$/.test(h))type(h);
+  }
+  $('i').value=' ';
+});
+
+$('cek').onclick=()=>{
+  let salah=0,kosong=0;
+  for(const x of Object.values(cells)){
+    const bad=x.v&&x.v!=x.h;
+    x.e.classList.toggle('x',!!bad);
+    if(bad)salah++;
+    if(!x.v)kosong++;
+  }
+  if(!salah&&!kosong){
+    $('m').textContent='Benar semua!';
+    $('m').className='ok';
+  }else{
+    $('m').textContent=`${salah} huruf salah, ${kosong} kotak masih kosong.`;
+    $('m').className='warn';
+  }
+};
+
+$('hapus').onclick=()=>{
+  if(!yakin){
+    yakin=1;
+    $('hapus').textContent='Yakin kosongkan?';
+    $('hapus').classList.add('confirm');
+    clearTimeout(hapusTimer);
+    hapusTimer=setTimeout(resetHapusBtn,3000);
+    return;
+  }
+  resetHapusBtn();
+  saved={};
+  try{localStorage.removeItem(KEYS())}catch(e){}
+  for(const id in cells){
+    cells[id].v='';
+    cells[id].e.classList.remove('x');
+    draw(id);
+  }
+  $('m').textContent='';
+  $('m').className='';
+};
+
+const KATEGORI=[
+  ['Mudah','levels_mudah.json'],
+  ['Sedang','levels_sedang.json'],
+  ['Sulit','levels_sulit.json'],
+  ['Lucu: Mode Halu','levels_halu.json']
+];
+
+async function ambil(f){
+  const r=await fetch(f,{cache:'no-cache'});
+  if(!r.ok)return null;
+  return r.json();
+}
+
+function pakai(f,d){
+  file=f;
+  data=d;
+  $('lv').textContent='';
+  d.forEach((l,n)=>$('lv').add(new Option('Level '+l.levelNumber,n)));
+  load(d[0]);
+}
+
 const isi={};
-(async()=>{for(const[nama,f]of KATEGORI){try{const d=await ambil(f);if(d&&d.length){isi[f]=d;$('kt').add(new Option(nama,f))}}catch(e){$('er').textContent+='File '+f+' rusak atau gagal dibuka. '}}
-const f=$('kt').value;if(f)pakai(f,isi[f]);else $('q').textContent='Belum ada soal yang bisa dibuka.'})();
-$('kt').onchange=()=>pakai($('kt').value,isi[$('kt').value]);$('lv').onchange=()=>load(data[$('lv').value]);
-</script></body></html>
+(async()=>{
+  for(const[nama,f]of KATEGORI){
+    try{
+      const d=await ambil(f);
+      if(d&&d.length){
+        isi[f]=d;
+        $('kt').add(new Option(nama,f));
+      }
+    }catch(e){
+      $('er').textContent+='File '+f+' rusak atau gagal dibuka. ';
+    }
+  }
+  const f=$('kt').value;
+  if(f)pakai(f,isi[f]);
+  else $('qt').textContent='Belum ada soal yang bisa dibuka.';
+})();
+
+$('kt').onchange=()=>pakai($('kt').value,isi[$('kt').value]);
+$('lv').onchange=()=>load(data[$('lv').value]);
+</script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+[
+  {
+    "levelNumber": 1,
+    "packageName": "Mudah",
+    "title": "Mudah - Level 1",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Saat ini juga, tepat di detik yang sedang berlangsung",
+        "answer": "SEKARANG",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Kembali ke rumah setelah beraktivitas atau bepergian",
+        "answer": "PULANG",
+        "startRow": 2,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Alat pembersih berbulu kasar atau halus untuk menyapu, menggosok, atau merapikan",
+        "answer": "SIKAT",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Keinginan kuat dan dorongan besar untuk meraih tujuan atau pencapaian tertentu",
+        "answer": "AMBISI",
+        "startRow": 5,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Pemimpin tingkat kelurahan yang mengurus administrasi serta pelayanan warga setempat",
+        "answer": "LURAH",
+        "startRow": 6,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Senjata atau alat luncur berujung runcing yang dilepaskan menggunakan busur",
+        "answer": "PANAH",
+        "startRow": 8,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Suasana pas lampu mati atau malam gulita tanpa cahaya",
+        "answer": "GELAP",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Pipa lentur untuk mengalirkan air, udara, atau cairan dari satu titik ke titik lain",
+        "answer": "SELANG",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Pohon berbunga merah muda atau putih khas Jepang yang mekar saat musim semi",
+        "answer": "SAKURA",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Terputus atau terbelah menjadi dua bagian akibat tekanan maupun benturan",
+        "answer": "PATAH",
+        "startRow": 2,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Membilas sisa sabun atau kotoran dengan air bersih hingga tuntas",
+        "answer": "BILAS",
+        "startRow": 5,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Tekun, rajin, dan penuh semangat saat mengerjakan sesuatu",
+        "answer": "GIAT",
+        "startRow": 0,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Perasaan tidak tenang, cemas, atau sulit diam karena memikirkan sesuatu",
+        "answer": "GELISAH",
+        "startRow": 2,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 2,
+    "packageName": "Mudah",
+    "title": "Mudah - Level 2",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Bahan tipis yang digunakan untuk menulis dan mencetak",
+        "answer": "KERTAS",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Tidak ingat sesuatu yang pernah diketahui",
+        "answer": "LUPA",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Kaca pada kamera atau kacamata untuk memfokuskan cahaya",
+        "answer": "LENSA",
+        "startRow": 2,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Pembungkus surat yang biasanya direkatkan",
+        "answer": "AMPLOP",
+        "startRow": 4,
+        "startCol": 3,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Pemilihan umum untuk memilih wakil rakyat atau pemimpin",
+        "answer": "PEMILU",
+        "startRow": 6,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Buah berwarna merah atau hijau dengan rasa manis atau asam",
+        "answer": "APEL",
+        "startRow": 7,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Memberikan penilaian atau tanggapan terhadap sesuatu",
+        "answer": "ULAS",
+        "startRow": 8,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Benda dari karet yang dapat mengembang saat ditiup",
+        "answer": "BALON",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Kelompok orang yang memiliki hubungan kekerabatan",
+        "answer": "KELUARGA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Tersusun teratur dan tidak berantakan",
+        "answer": "RAPI",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Gambaran permukaan bumi pada bidang datar",
+        "answer": "PETA",
+        "startRow": 6,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Pertunjukan trik yang tampak seperti keajaiban",
+        "answer": "SULAP",
+        "startRow": 0,
+        "startCol": 5,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Alat untuk menerangi ruangan dalam gelap",
+        "answer": "LAMPU",
+        "startRow": 4,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 14,
+        "number": 14,
+        "clue": "Nilai kredit untuk menggunakan layanan telepon seluler",
+        "answer": "PULSA",
+        "startRow": 4,
+        "startCol": 8,
+        "direction": "DOWN"
+      },
+      {
+        "id": 15,
+        "number": 15,
+        "clue": "Ukuran bidang atau permukaan suatu wilayah",
+        "answer": "LUAS",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 3,
+    "packageName": "Mudah",
+    "title": "Paket Mudah - Level 3",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Kendaraan air yang digunakan untuk berlayar di laut",
+        "answer": "PERAHU",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Panggung tinggi tempat pertunjukan seni atau teater",
+        "answer": "PENTAS",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Menahan diri dari makan dan minum sepanjang hari",
+        "answer": "PUASA",
+        "startRow": 4,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Memasukkan makanan ke dalam mulut lalu menelannya",
+        "answer": "MAKAN",
+        "startRow": 5,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Bulan keempat dalam kalender masehi",
+        "answer": "APRIL",
+        "startRow": 7,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Melihat serta memahami isi tulisan di buku",
+        "answer": "BACA",
+        "startRow": 8,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Alat tulis berwarna hitam yang bisa dihapus",
+        "answer": "PENSIL",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Menyimpan perasaan rapat-rapat di dalam hati",
+        "answer": "PENDAM",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Tempat berhenti kendaraan bermotor sementara waktu",
+        "answer": "PARKIR",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Merendahkan martabat atau pandangan rendah kepada seseorang",
+        "answer": "HINA",
+        "startRow": 0,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Angka kepandaian yang diberikan oleh guru",
+        "answer": "NILAI",
+        "startRow": 5,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Tempat menampung abu dan puntung rokok",
+        "answer": "ASBAK",
+        "startRow": 1,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Keterangan lengkap lokasi rumah atau gedung",
+        "answer": "ALAMAT",
+        "startRow": 4,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  }
+]

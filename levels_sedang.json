@@ -1,0 +1,263 @@
+[
+  {
+    "levelNumber": 1,
+    "packageName": "Sedang",
+    "title": "Sedang - Level 1",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Ibu kota provinsi paling timur di nusantara kita",
+        "answer": "JAYAPURA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Sistem keyakinan yang dianut manusia untuk mendekatkan diri kepada sang pencipta",
+        "answer": "RELIGI",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Huruf ketiga dalam abjad Yunani setelah alfa dan beta (ejaan Indonesia)",
+        "answer": "GAMA",
+        "startRow": 3,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Seseorang yang mementaskan keindahan gerak tubuh di atas panggung",
+        "answer": "PENARI",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Segala benda yang mempercantik tampilan suatu ruangan",
+        "answer": "HIAS",
+        "startRow": 6,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Kondisi makanan yang sudah tidak layak dikonsumsi karena jamur",
+        "answer": "BUSUK",
+        "startRow": 6,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Pekerjaan konstruksi besar yang dikerjakan dalam kurun waktu tertentu",
+        "answer": "PROYEK",
+        "startRow": 9,
+        "startCol": 1,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Hewan savana yang gemar memakan pucuk daun pohon akasia tinggi",
+        "answer": "JERAPAH",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Mamalia yang memiliki duri tajam untuk melindungi diri dari pemangsa",
+        "answer": "LANDAK",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Pembatas halaman rumah yang terbuat dari besi atau kayu",
+        "answer": "PAGAR",
+        "startRow": 0,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Manusia yang kehidupannya dirampas dan diperjualbelikan pada masa lampau",
+        "answer": "BUDAK",
+        "startRow": 5,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Nama lain yang sering digunakan untuk menyamarkan identitas asli seseorang",
+        "answer": "ALIAS",
+        "startRow": 0,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Sifat batin yang membedakan perangai antara satu individu dengan lainnya",
+        "answer": "KARAKTER",
+        "startRow": 2,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  },
+  {
+    "levelNumber": 2,
+    "packageName": "Sedang",
+    "title": "Sedang - Level 2",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Ilusi gerak dari rangkaian gambar diam",
+        "answer": "ANIMASI",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Rumus kimia senyawa garam dapur dari ikatan natrium dan klorin",
+        "answer": "NACL",
+        "startRow": 1,
+        "startCol": 6,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Istilah Jawa untuk anyaman bilah bambu yang dipakai sebagai dinding rumah",
+        "answer": "GEDEK",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Bentuk terikat dari bahasa Sanskerta yang bermakna lima",
+        "answer": "PANCA",
+        "startRow": 3,
+        "startCol": 5,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Peluncuran resmi produk, karya, atau aplikasi ke publik",
+        "answer": "RILIS",
+        "startRow": 4,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Merasa rugi atau kekurangan anggaran",
+        "answer": "TEKOR",
+        "startRow": 6,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Alat tukar yang sering membuat orang rela bekerja keras",
+        "answer": "DUIT",
+        "startRow": 7,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Merek obat lokal berbahan dimenhidrinat untuk mencegah mabuk perjalanan",
+        "answer": "ANTIMO",
+        "startRow": 9,
+        "startCol": 3,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Urutan langkah logis yang membuat komputer tahu apa yang harus dilakukan",
+        "answer": "ALGORITMA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Perusahaan pengolahan susu asal Indonesia yang memproduksi merek Indomilk",
+        "answer": "INDOLAKTO",
+        "startRow": 0,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Ikan kecil yang populer diawetkan dalam kaleng bersama saus tomat",
+        "answer": "SARDEN",
+        "startRow": 4,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Pasukan militer yang bertempur dengan berjalan kaki",
+        "answer": "INFANTRI",
+        "startRow": 0,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 13,
+        "number": 13,
+        "clue": "Regu atau kelompok yang bekerja sama mencapai satu tujuan",
+        "answer": "TIM",
+        "startRow": 7,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 14,
+        "number": 14,
+        "clue": "Persekutuan antara dua pihak atau lebih untuk mencapai tujuan bersama",
+        "answer": "ALIANSI",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  }
+]
