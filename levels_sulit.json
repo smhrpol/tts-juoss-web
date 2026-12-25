@@ -1,0 +1,119 @@
+[
+  {
+    "levelNumber": 1,
+    "packageName": "Sulit",
+    "title": "Sulit - Level 1",
+    "rows": 10,
+    "cols": 10,
+    "clues": [
+      {
+        "id": 1,
+        "number": 1,
+        "clue": "Istilah bahasa Italia untuk tembikar tanah liat kemerahan yang dibakar tanpa glasir",
+        "answer": "TERRACOTTA",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 2,
+        "number": 2,
+        "clue": "Hero penembak jitu berjuluk mantan musisi di game mobile populer Whiteout Survival",
+        "answer": "LYNN",
+        "startRow": 2,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 3,
+        "number": 3,
+        "clue": "Raja Kera sakti legendaris dari kisah Tiongkok dan game aksi",
+        "answer": "WUKONG",
+        "startRow": 3,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 4,
+        "number": 4,
+        "clue": "Nilai atau data yang menyimpang jauh dari pola umum",
+        "answer": "OUTLIER",
+        "startRow": 5,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 5,
+        "number": 5,
+        "clue": "Bakal makhluk hidup pada tahap awal perkembangan sebelum lahir atau menetas",
+        "answer": "EMBRIO",
+        "startRow": 7,
+        "startCol": 4,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 6,
+        "number": 6,
+        "clue": "Sungai panjang di Asia Tenggara yang mengalir dari dataran tinggi ke Laut Andaman",
+        "answer": "SALWEEN",
+        "startRow": 9,
+        "startCol": 0,
+        "direction": "ACROSS"
+      },
+      {
+        "id": 7,
+        "number": 7,
+        "clue": "Kota di negara bagian Ohio, AS, atau kota tua ikonik di Spanyol",
+        "answer": "TOLEDO",
+        "startRow": 0,
+        "startCol": 0,
+        "direction": "DOWN"
+      },
+      {
+        "id": 8,
+        "number": 8,
+        "clue": "Titik atau bercak kecil yang sering jadi kiasan cela",
+        "answer": "NOKTAH",
+        "startRow": 2,
+        "startCol": 2,
+        "direction": "DOWN"
+      },
+      {
+        "id": 9,
+        "number": 9,
+        "clue": "Kata kunci perulangan bersyarat dalam pemrograman",
+        "answer": "WHILE",
+        "startRow": 3,
+        "startCol": 4,
+        "direction": "DOWN"
+      },
+      {
+        "id": 10,
+        "number": 10,
+        "clue": "Senapan berlaras pendek yang ringkas untuk pertempuran jarak menengah",
+        "answer": "KARABIN",
+        "startRow": 3,
+        "startCol": 6,
+        "direction": "DOWN"
+      },
+      {
+        "id": 11,
+        "number": 11,
+        "clue": "Umbi talas dengan rasa manis gurih yang populer di aneka minuman",
+        "answer": "TARO",
+        "startRow": 0,
+        "startCol": 7,
+        "direction": "DOWN"
+      },
+      {
+        "id": 12,
+        "number": 12,
+        "clue": "Ilmuwan kimia pencetus bilangan konstanta jumlah partikel per mol",
+        "answer": "AVOGADRO",
+        "startRow": 0,
+        "startCol": 9,
+        "direction": "DOWN"
+      }
+    ]
+  }
+]
